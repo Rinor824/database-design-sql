@@ -148,7 +148,7 @@ HAVING COUNT(*) = (
         SELECT COUNT(*) AS cnt
         FROM flug
         GROUP BY ziel
-    ) x
+    ) 
 );
 
 ```
@@ -180,7 +180,7 @@ HAVING COUNT(*) = (
         SELECT COUNT(*) AS cnt
         FROM wartung
         GROUP BY techniker_nummer
-    ) x
+    ) 
 );
 
 ```
